@@ -1,0 +1,399 @@
+```html
+<!DOCTYPE html>
+
+<!--
+=========================================================
+PORTFÓLIO PESSOAL - CLEBER S. MORAES
+Disciplina: Fundamentos da Programação Web
+
+Tecnologias utilizadas:
+- HTML5
+- CSS3
+- JavaScript
+
+Objetivo:
+Apresentar informações pessoais, formação acadêmica,
+portfólio de projetos e formulário de contato.
+
+Autor: Cleber S. Moraes
+=========================================================
+-->
+
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Configurações básicas da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título exibido na aba do navegador -->
+    <title>Cleber | Portfólio Pessoal</title>
+
+    <!-- Arquivo CSS principal -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fonte Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- =====================================================
+     CABEÇALHO / MENU DE NAVEGAÇÃO
+====================================================== -->
+
+<header>
+
+    <nav class="navbar">
+
+        <!-- Logo do site -->
+        <div class="logo">
+            CL<span>WEB</span>
+        </div>
+
+        <!-- Menu principal -->
+        <ul class="menu">
+
+            <li><a href="#sobre">Sobre</a></li>
+
+            <li><a href="#formacao">Formação</a></li>
+
+            <li><a href="#portfolio">Portfólio</a></li>
+
+            <li><a href="#contato">Contato</a></li>
+
+        </ul>
+
+        <!-- Botão de alternância tema claro/escuro -->
+        <button id="themeBtn">
+            🌙
+        </button>
+
+        <!-- Botão menu mobile -->
+        <div id="mobileBtn">
+            ☰
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- =====================================================
+     HERO SECTION
+====================================================== -->
+
+<section id="hero">
+
+    <div class="hero-content">
+
+        <h1>Olá, eu sou Cleber</h1>
+
+        <h2>Desenvolvedor Web em Formação</h2>
+
+        <p>
+            Apaixonado por tecnologia, programação
+            e criação de soluções digitais.
+        </p>
+
+        <!-- Botão para contato -->
+        <a href="#contato" class="btn">
+            Entre em Contato
+        </a>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     SOBRE MIM
+====================================================== -->
+
+<section id="sobre">
+
+    <div class="container">
+
+        <h2 class="titulo">
+            Sobre Mim
+        </h2>
+
+        <div class="sobre-grid">
+
+            <!-- Foto de perfil -->
+            <div>
+                <img src="img/cleber.png"
+                     alt="Foto de perfil de Cleber">
+            </div>
+
+            <!-- Informações pessoais -->
+            <div>
+
+                <p>
+                    Sou estudante de Análise e Desenvolvimento
+                    de Sistemas e atuo profissionalmente como
+                    Desenvolvedor Web.
+                </p>
+
+                <p>
+                    Tenho experiência no desenvolvimento
+                    de aplicações utilizando Python,
+                    Django, JavaScript, PostgreSQL e APIs REST.
+                </p>
+
+                <p>
+                    Meu objetivo é evoluir continuamente
+                    na área de tecnologia.
+                </p>
+
+                <h3>Hobbies</h3>
+
+                <ul>
+
+                    <li>Programação</li>
+                    <li>Leitura</li>
+                    <li>Tecnologia</li>
+                    <li>Projetos Voluntários</li>
+                    <li>Aprender novas habilidades</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     FORMAÇÃO ACADÊMICA
+====================================================== -->
+
+<section id="formacao">
+
+    <div class="container">
+
+        <h2 class="titulo">
+            Formação
+        </h2>
+
+        <div class="cards">
+
+            <!-- Formação acadêmica -->
+            <div class="card">
+
+                <h3>Graduação</h3>
+
+                <div class="timeline-item">
+
+                    <h3>
+                        Análise e Desenvolvimento
+                        de Sistemas
+                    </h3>
+
+                    <p>
+                        UNINTER - Em andamento
+                    </p>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <h3>
+                        Gestão Financeira
+                    </h3>
+
+                    <p>
+                        Anhanguera - Concluído em 2017
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Cursos -->
+            <div class="card">
+
+                <h3>Cursos</h3>
+
+                <ul>
+
+                    <li>Programador Web</li>
+                    <li>Banco de Dados</li>
+                    <li>Automação de Sistemas</li>
+                    <li>Excel Avançado</li>
+                    <li>Gerenciamento de Projetos</li>
+                    <li>Gestão de Negócios</li>
+
+                </ul>
+
+                <h3>Domínio Técnico</h3>
+
+                <ul>
+
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>Django</li>
+
+                </ul>
+
+            </div>
+
+            <!-- Idiomas -->
+            <div class="card">
+
+                <h3>Idiomas</h3>
+
+                <ul>
+
+                    <li>Português - Nativo</li>
+
+                    <li>Inglês - Básico</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     PORTFÓLIO
+====================================================== -->
+
+<section id="portfolio">
+
+    <div class="container">
+
+        <h2 class="titulo">
+            Portfólio
+        </h2>
+
+        <div class="cards">
+
+            <!-- Projeto 1 -->
+            <div class="card projeto">
+
+                <h3>Sistema de Voluntariado</h3>
+
+                <p>
+                    Sistema para gerenciamento
+                    de grupos voluntários.
+                </p>
+
+                <a href="https://labysim.com/" class="btn-card" target="_blank">
+                    Ver Projeto
+                </a>
+
+            </div>
+
+            <!-- Projeto 2 -->
+            <div class="card projeto">
+
+                <h3>Blog em Django</h3>
+
+                <p>
+                    Plataforma para publicação
+                    de conteúdos.
+                </p>
+
+                <a href="https://labysim.com/core/feed/" class="btn-card" target="_blank">
+                    Ver Projeto
+                </a>
+
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="card projeto">
+
+                <h3>Site Institucional</h3>
+
+                <p>
+                    Projeto desenvolvido com
+                    HTML, CSS e JavaScript.
+                </p>
+
+                <a href="https://labysim.com/" class="btn-card" target="_blank">
+                    Ver Projeto
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     CONTATO
+====================================================== -->
+
+<section id="contato">
+
+    <div class="container">
+
+        <h2 class="titulo">
+            Contato
+        </h2>
+
+        <!-- Área de mensagens de sucesso -->
+        <div id="mensagemSucesso"></div>
+
+        <br>
+
+        <!-- Formulário de contato -->
+        <form id="formContato">
+
+            <input
+                type="text"
+                id="nome"
+                placeholder="Nome">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="E-mail">
+
+            <textarea
+                id="mensagem"
+                rows="6"
+                placeholder="Mensagem"></textarea>
+
+            <button type="submit">
+                Enviar Mensagem
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- =====================================================
+     RODAPÉ
+====================================================== -->
+
+<footer>
+
+    <p>
+        © 2026 - Portfólio Pessoal
+    </p>
+
+</footer>
+
+<!-- Arquivo JavaScript -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
+```
